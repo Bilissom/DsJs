@@ -1,14 +1,15 @@
 {
   "name": "dsjs",
   "version": "1.0.0",
-  "main": "AT1.js",
+  "description": "Desafios de JavaScript - Lógica de Programação",
   "scripts": {
+    "d1": "node D1/D1.js",
+    "d2": "node D2/D2.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
+  "author": "Alisson Caio",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "prompt-sync": "^4.2.0"
   }
